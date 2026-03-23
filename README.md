@@ -1,16 +1,45 @@
-# React + Vite
+# React BMI Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **responsive BMI (Body Mass Index) Calculator** built with **React**, **Tailwind CSS**, and **DaisyUI**.  
+It allows users to enter their **weight (lbs)** and **height (in)** and calculates their BMI instantly with a friendly UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🖥️ Demo
 
-## React Compiler
+Check out the live application here: [Live Link](https://react-bmi-calculator-2026.netlify.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ⚡ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Responsive design for **mobile, tablet, and desktop**.
+- User-friendly input fields for weight and height.
+- Instant BMI calculation with result display.
+- Clear and modern UI using **Tailwind CSS** and **DaisyUI**.
+- Reload button to reset inputs.
+
+---
+
+## 🛠️ Technologies Used
+
+- React – Frontend framework.
+- Tailwind CSS – Utility-first CSS framework.
+- DaisyUI – Tailwind CSS component library for buttons, cards, etc.
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v14+ recommended)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+
+```bash id="t1i1n5"
+git clone https://github.com/nayan12dey/BMI-Calculator.git
+cd BMI-Calculator
